@@ -1,0 +1,27 @@
+version: '3.8'
+services:
+  backend:
+    build: ./backend
+    ports:
+      - "4000:4000"
+    environment:
+      - AI_URL=http://ai:8000
+      - MONGO_URI=mongodb://mongo:27017/renzo
+      - JWT_SECRET=dev-secret
+    depends_on:
+      - ai
+      - mongo
+  ai:
+    build: ./ai-service
+    ports:
+      - "8000:8000"
+  mongo:
+    image: mongo:6
+    ports:
+      - "27017:27017"
+  frontend:
+    build: ./frontend
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend

@@ -1,0 +1,2 @@
+{"event":"verify-request","at":"2025-10-28T07:06:11.127Z","aiUrl":"http://localhost:8000","body":{"metadata":{"source":"test"},"video_url":"https://example.com/valid_video.mp4"}}
+{"event":"verify-response","status":200,"data":{"verified":true,"confidence":0.92,"reasons":["matches-authentic-signature"],"input":{"video_url":"https://example.com/valid_video.mp4","metadata":{"source":"test"}}}}

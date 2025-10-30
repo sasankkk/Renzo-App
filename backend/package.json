@@ -1,0 +1,27 @@
+{
+  "name": "renzo-backend",
+  "version": "0.1.0",
+  "description": "Renzo backend API (Express) - MVP stub",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "lint": "echo 'no linter configured'"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^10.0.0",
+    "express": "^4.17.1",
+  "jsonwebtoken": "^8.5.1",
+  "axios": "^1.4.0",
+    "mongoose": "^6.0.0",
+    "multer": "^1.4.2"
+    ,"bcryptjs": "^2.4.3",
+    "mongodb-memory-server": "^8.11.0"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.7"
+  }
+}

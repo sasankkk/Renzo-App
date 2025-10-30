@@ -1,0 +1,33 @@
+.root{min-height:100vh;display:flex;flex-direction:column;font-family:Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial}
+:root{
+	--bg1: #0ea5e9; /* sky blue */
+	--bg2: #f472b6; /* pink */
+	--card: #ffffffcc;
+	--muted: #7b7f87;
+}
+body{margin:0;padding:0;background:linear-gradient(135deg,var(--bg1),var(--bg2));color:#0b1220}
+.container{max-width:1100px;margin:0 auto;padding:24px}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+.brand{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none;font-weight:700;font-size:20px}
+.brand-logo{width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,#ffffff44,#ffffff22);display:flex;align-items:center;justify-content:center;color:#0b1220;font-weight:800}
+.nav-links{display:flex;gap:12px}
+.nav-links a{color:#fff;text-decoration:none;padding:8px 12px;border-radius:8px;background:transparent}
+.hero{display:flex;gap:32px;align-items:center;padding:48px 0}
+.hero-left{flex:1;color:#fff}
+.hero h1{font-size:40px;margin:0 0 12px;line-height:1.05}
+.hero p{color:rgba(255,255,255,0.95);margin:0 0 20px;font-size:18px}
+.cta-row{display:flex;gap:12px}
+.btn{background:linear-gradient(90deg,var(--bg2),#ff7ab6);color:#fff;padding:12px 18px;border-radius:12px;border:0;cursor:pointer;font-weight:600}
+.btn.alt{background:transparent;border:1px solid rgba(255,255,255,0.2)}
+.hero-right{flex:1}
+.card{background:var(--card);backdrop-filter:blur(6px);padding:18px;border-radius:14px}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:24px}
+.feature{background:linear-gradient(180deg,#ffffffcc,#ffffffaa);padding:16px;border-radius:12px}
+.feature h3{margin:0 0 8px}
+.page{padding:24px 0}
+.form-card{background:#fff;padding:20px;border-radius:12px;max-width:420px}
+input, textarea{display:block;margin:10px 0;padding:10px;width:100%;border-radius:8px;border:1px solid #e6e6e9}
+button{padding:10px 14px;border-radius:10px;border:0;background:linear-gradient(90deg,var(--bg1),var(--bg2));color:#fff;font-weight:600}
+.footer{padding:30px 0;color:#fff;margin-top:auto}
+.muted{color:var(--muted)}
+
